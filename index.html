@@ -313,8 +313,10 @@ table.sc td.rk{width:34px;text-align:center;font-weight:900;color:var(--blue)}
 .game.dark .ic{background:linear-gradient(135deg,#12315a,#0b1018)!important}
 .game .go{flex:none;font-size:24px;color:var(--blue);font-weight:900}
 .filter{display:flex;flex-wrap:wrap;gap:6px;background:var(--soft);border:2px solid var(--line);border-radius:18px;padding:5px}
-.filter button{flex:1 1 auto;min-width:48px;border:0;background:transparent;border-radius:13px;min-height:44px;font-weight:900;color:var(--muted);cursor:pointer;font-size:15px}
+.filter button{flex:1 1 0;min-width:0;padding:0 2px;border:0;background:transparent;border-radius:13px;min-height:44px;font-weight:900;color:var(--muted);cursor:pointer;font-size:15px}
 .filter button.on{background:#fff;color:var(--blue);box-shadow:0 3px 8px rgba(18,49,90,.12)}
+.brandtitle{font-size:clamp(40px,11vw,64px);font-weight:900;line-height:1.02;letter-spacing:-.02em;margin:10px 0 6px}
+.hero .mascot{margin-top:6px}
 .foot{text-align:center;color:var(--muted);font-size:13px;margin:20px 0}
 </style>
 </head>
@@ -322,7 +324,7 @@ table.sc td.rk{width:34px;text-align:center;font-weight:900;color:var(--blue)}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="mcg" x1="0" x2="1"><stop offset="0" stop-color="#0b5e2f"/><stop offset=".45" stop-color="#16a352"/><stop offset="1" stop-color="#0a5229"/></linearGradient> <linearGradient id="mcy" x1="0" x2="1"><stop offset="0" stop-color="#eaaa00"/><stop offset=".45" stop-color="#ffe14d"/><stop offset="1" stop-color="#e2a400"/></linearGradient> <linearGradient id="mcm" x1="0" x2="1"><stop offset="0" stop-color="#9aa4ad"/><stop offset=".5" stop-color="#f1f4f6"/><stop offset="1" stop-color="#8d97a0"/></linearGradient></defs></svg>
 <header class="top">
   <div class="top-in">
-    <div class="logo"><span class="logo-can" aria-hidden="true"><svg width="30" height="30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#0b5e2f"/><stop offset=".45" stop-color="#14a04f"/><stop offset="1" stop-color="#0a5229"/></linearGradient><linearGradient id="cy" x1="0" x2="1"><stop offset="0" stop-color="#eaaa00"/><stop offset=".45" stop-color="#ffe14d"/><stop offset="1" stop-color="#e2a400"/></linearGradient><linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#9aa4ad"/><stop offset=".5" stop-color="#eef2f5"/><stop offset="1" stop-color="#8d97a0"/></linearGradient></defs><rect x="17" y="9" width="30" height="47" rx="5" fill="url(#cg)"/><rect x="17" y="24" width="30" height="31" fill="url(#cy)"/><rect x="19" y="4" width="26" height="7" rx="3" fill="url(#cr)"/><rect x="19" y="54" width="26" height="6" rx="3" fill="url(#cr)"/><rect x="29" y="5.5" width="8" height="2.4" rx="1.2" fill="#6b757e"/><text x="32" y="20" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="7" fill="#ffd200">Gösser</text><text x="32" y="33" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="6" letter-spacing=".1" fill="#0b7a3b">RADLER</text><circle cx="32" cy="45.5" r="6.5" fill="#fff3a6" stroke="#0b7a3b" stroke-width="1.3"/><path d="M32 39.5v12M26 45.5h12M27.6 41.1l8.8 8.8M36.4 41.1l-8.8 8.8" stroke="#eaaa00" stroke-width="1"/><rect x="20" y="10" width="3" height="44" rx="1.5" fill="#fff" opacity=".25"/></svg></span>Radlers Bierkasten</div>
+    <div class="logo"><span class="logo-can" aria-hidden="true"><svg width="30" height="30" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><defs><linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#0b5e2f"/><stop offset=".45" stop-color="#14a04f"/><stop offset="1" stop-color="#0a5229"/></linearGradient><linearGradient id="cy" x1="0" x2="1"><stop offset="0" stop-color="#eaaa00"/><stop offset=".45" stop-color="#ffe14d"/><stop offset="1" stop-color="#e2a400"/></linearGradient><linearGradient id="cr" x1="0" x2="1"><stop offset="0" stop-color="#9aa4ad"/><stop offset=".5" stop-color="#eef2f5"/><stop offset="1" stop-color="#8d97a0"/></linearGradient></defs><rect x="17" y="9" width="30" height="47" rx="5" fill="url(#cg)"/><rect x="17" y="24" width="30" height="31" fill="url(#cy)"/><rect x="19" y="4" width="26" height="7" rx="3" fill="url(#cr)"/><rect x="19" y="54" width="26" height="6" rx="3" fill="url(#cr)"/><rect x="29" y="5.5" width="8" height="2.4" rx="1.2" fill="#6b757e"/><text x="32" y="20" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-weight="700" font-size="7" fill="#ffd200">Gösser</text><text x="32" y="33" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-weight="900" font-size="6" letter-spacing=".1" fill="#0b7a3b">RADLER</text><circle cx="32" cy="45.5" r="6.5" fill="#fff3a6" stroke="#0b7a3b" stroke-width="1.3"/><path d="M32 39.5v12M26 45.5h12M27.6 41.1l8.8 8.8M36.4 41.1l-8.8 8.8" stroke="#eaaa00" stroke-width="1"/><rect x="20" y="10" width="3" height="44" rx="1.5" fill="#fff" opacity=".25"/></svg></span>Alle Spiele</div>
     <div class="sp"></div>
   </div>
 </header>
@@ -330,8 +332,7 @@ table.sc td.rk{width:34px;text-align:center;font-weight:900;color:var(--blue)}
 <main class="wrap">
   <div class="hero">
     <span class="mascot lg" id="mascot"></span>
-    <h1>Was spielen wir <span>heute</span>?</h1>
-    <p class="muted">Tippe auf ein Spiel. Alle Server werden beim Öffnen dieser Seite schon mal geweckt. ☕</p>
+    <h1 class="brandtitle">Radlers <span>Bierkasten</span></h1>
   </div>
 
   <div class="card">
@@ -340,7 +341,6 @@ table.sc td.rk{width:34px;text-align:center;font-weight:900;color:var(--blue)}
   </div>
 
   <div class="games" id="games"></div>
-  <p class="foot">Neue Spiele oder Adressen trägst du oben in der Datei <code>index.html</code> in der Liste <code>SPIELE</code> ein.</p>
 </main>
 
 <script>
@@ -397,16 +397,15 @@ const SPIELE = [
     };
     const list = SPIELE.filter(fits);
     $('games').innerHTML = list.map((s, i) => {
-      const st = !s.url ? '<span class="st">noch nicht online</span>'
-        : !status[s.name] ? '<span class="st ok">bereit</span>'
-        : status[s.name] === 'ok' ? '<span class="st ok">● wach</span>'
-        : status[s.name] === 'err' ? '<span class="st">nicht erreichbar</span>'
-        : '<span class="st wake">wird geweckt …</span>';
+      const st = !s.url ? '<span class="st">bald</span>'
+        : status[s.name] === 'wake' ? '<span class="st wake">startet …</span>'
+        : status[s.name] === 'err' ? ''
+        : '<span class="st ok">● bereit</span>';
       return `<a class="game ${s.url ? '' : 'off'} ${s.dunkel ? 'dark' : ''}" href="${esc(s.url || '#')}" style="animation-delay:${i * 60}ms">
         <span class="ic" style="background:${esc(s.farbe)}22">${esc(s.icon)}</span>
         <span class="tx"><h3>${esc(s.name)}</h3><p>${esc(s.text)}</p><span class="meta"><span>${s.min}–${s.max} Spieler</span>${st}</span></span>
         <span class="go">›</span></a>`;
-    }).join('') || '<p class="center muted">Für diese Spielerzahl ist noch kein Spiel eingetragen.</p>';
+    }).join('') || '<p class="center muted">Für so viele Leute haben wir noch kein Spiel. 🍺</p>';
   }
   $('filter').addEventListener('click', (e) => {
     const b = e.target.closest('button');
