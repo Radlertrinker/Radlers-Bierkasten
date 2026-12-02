@@ -1,0 +1,32 @@
+# Radlers Spiele – Übersicht
+
+Eine Startseite mit allen Radler-Spielen. Ein Klick auf eine Kachel öffnet das Spiel unter seiner eigenen Adresse. Die Spiele bleiben getrennte Dienste und werden nicht verändert.
+
+- **Filter „Wie viele seid ihr?“**: Er zeigt nur Spiele, die zur Spielerzahl passen. Die Auswahl wird im Browser gemerkt.
+- **Aufwecken**: Beim Öffnen der Seite wird jeder Render-Dienst über `/healthz` angepingt. So sind die kostenlosen Server meist wach, bis ihr euch entschieden habt. Die Kachel zeigt „wird geweckt …“ und dann „● wach“.
+- **Design**: wie Dito (Farben, Schrift, Karten, Radler-Maskottchen).
+
+## Spiele eintragen
+
+Oben in `index.html` steht die Liste `SPIELE`:
+
+```js
+{ name: 'Werwolf', text: '…', icon: '🐺', farbe: '#12315a', min: 8, max: 20, url: 'https://radlers-werwolf.onrender.com', server: true, dunkel: true },
+```
+
+- `url: ''` bedeutet, das Spiel ist noch nicht online. Die Kachel wird dann ausgegraut.
+- **Bitte prüfen:** Die Adressen von Spion und Werwolf sind die Render-Standardnamen. Sie stimmen nur, wenn du die Dienste genau so benennst. Die Adressen von Boggle und Galgenmännchen musst du noch eintragen.
+
+## Zurück zum Hub
+
+Spion & Imposter und Werwolf zeigen oben einen 🏠-Knopf, wenn auf Render die Umgebungsvariable `HUB_URL` gesetzt ist (z. B. `https://radlertrinker.github.io/Radlers-Spiele/`). Dito, Boggle und Galgenmännchen können den Knopf später genauso bekommen.
+
+## Veröffentlichen (kostenlos, ohne Server)
+
+**GitHub Pages:** Repo → Settings → Pages → Branch `main`, Ordner `/ (root)` → Save. Die Adresse ist dann `https://radlertrinker.github.io/Radlers-Spiele/`.
+
+Alternativ als **Render Static Site**: Publish Directory `.`, kein Build-Befehl. Eine Static Site schläft nicht ein.
+
+## Später möglich
+
+Alle Spiele auf einem Server zusammenlegen (`/dito`, `/spion`, `/werwolf`). Dann gibt es nur einen Kaltstart und ein gemeinsames Login per Spielleiter-PIN. Dafür müssen die bestehenden Spiele umgebaut werden, deshalb ist das ein eigener Schritt.
