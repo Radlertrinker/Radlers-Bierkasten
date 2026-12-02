@@ -1,4 +1,4 @@
-# Radlers Spiele – Übersicht
+# Radlers Bierkasten – alle Spiele
 
 Eine Startseite mit allen Radler-Spielen. Ein Klick auf eine Kachel öffnet das Spiel unter seiner eigenen Adresse. Die Spiele bleiben getrennte Dienste und werden nicht verändert.
 
@@ -19,11 +19,11 @@ Oben in `index.html` steht die Liste `SPIELE`:
 
 ## Zurück zum Hub
 
-Spion & Imposter und Werwolf zeigen oben einen 🏠-Knopf, wenn auf Render die Umgebungsvariable `HUB_URL` gesetzt ist (z. B. `https://radlertrinker.github.io/Radlers-Spiele/`). Dito, Boggle und Galgenmännchen können den Knopf später genauso bekommen.
+Spion & Imposter und Werwolf zeigen oben einen 🏠-Knopf, wenn auf Render die Umgebungsvariable `HUB_URL` gesetzt ist (z. B. `https://radlertrinker.github.io/radlers-bierkasten/`). Dito, Boggle und Galgenmännchen können den Knopf später genauso bekommen.
 
 ## Veröffentlichen (kostenlos, ohne Server)
 
-**GitHub Pages:** Repo → Settings → Pages → Branch `main`, Ordner `/ (root)` → Save. Die Adresse ist dann `https://radlertrinker.github.io/Radlers-Spiele/`.
+**GitHub Pages:** Repo → Settings → Pages → Branch `main`, Ordner `/ (root)` → Save. Die Adresse ist dann `https://radlertrinker.github.io/radlers-bierkasten/`.
 
 Alternativ als **Render Static Site**: Publish Directory `.`, kein Build-Befehl. Eine Static Site schläft nicht ein.
 
