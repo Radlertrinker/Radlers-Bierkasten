@@ -15,7 +15,7 @@ Oben in `index.html` steht die Liste `SPIELE`:
 ```
 
 - `url: ''` bedeutet, das Spiel ist noch nicht online. Die Kachel wird dann ausgegraut.
-- **Bitte prüfen:** Die Adressen von Spion und Werwolf sind die Render-Standardnamen. Sie stimmen nur, wenn du die Dienste genau so benennst. Die Adressen von Boggle und Galgenmännchen musst du noch eintragen.
+- **Bitte prüfen:** Die Adressen von Spion und Werwolf sind die Render-Standardnamen. Sie stimmen nur, wenn du die Dienste genau so benennst. Boggle öffnet die Seite auf GitHub Pages und weckt über `wecken` den Server auf Render.
 
 ## Zurück zum Hub
 

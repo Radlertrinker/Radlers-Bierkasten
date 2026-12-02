@@ -347,15 +347,16 @@ table.sc td.rk{width:34px;text-align:center;font-weight:900;color:var(--blue)}
 /* =========================================================
    HIER die Spiele pflegen.
    url:     Adresse des Spiels ('' = noch nicht online, Kachel wird ausgegraut)
-   server:  true, wenn es ein Render-Dienst ist (wird beim Öffnen geweckt)
+   server:  true, wenn das Spiel selbst ein Render-Dienst ist (wird über /healthz geweckt)
+   wecken:  Adresse eines Render-Servers, der beim Öffnen geweckt wird (z. B. Boggle: Seite auf GitHub Pages, Server auf Render)
    min/max: Spielerzahl für den Filter
    ========================================================= */
 const SPIELE = [
   { name: 'Dito', text: 'Denk wie die anderen – am besten wie genau einer.', icon: '🎯', farbe: '#1e6fd9', min: 3, max: 15, url: 'https://radlers-dito.onrender.com', server: true },
   { name: 'Spion & Imposter', text: 'Alle kennen den Begriff – bis auf einen.', icon: '🕵️', farbe: '#e0457b', min: 3, max: 20, url: 'https://radlers-spion-imposter.onrender.com', server: true },
   { name: 'Werwolf', text: 'Rollenkarten und Spielleiter-Hilfe für eure Runde.', icon: '🐺', farbe: '#12315a', min: 8, max: 20, url: 'https://radlers-werwolf.onrender.com', server: true, dunkel: true },
-  { name: 'Boggle', text: 'Wörter im Buchstabengitter finden.', icon: '🔤', farbe: '#14b8c4', min: 2, max: 10, url: '', server: true },
-  { name: 'Galgenmännchen', text: 'Rate das Wort, bevor das Männchen hängt.', icon: '🪢', farbe: '#7c5cd6', min: 1, max: 10, url: '', server: false },
+  { name: 'Boggle', text: 'Wörter im Buchstabengitter finden.', icon: '🔤', farbe: '#14b8c4', min: 2, max: 10, url: 'https://radlertrinker.github.io/Radlers-Boggle-Server/', wecken: 'https://radlers-boggle-server.onrender.com/' },
+  { name: 'Galgenmännchen', text: 'Rate das Wort, bevor das Männchen hängt.', icon: '🪢', farbe: '#7c5cd6', min: 1, max: 10, url: 'https://radlertrinker.github.io/Radler-Hangman/' },
 ];
 
 (function () {
@@ -376,12 +377,12 @@ const SPIELE = [
 
   // Render-Dienste aufwecken (kostenloser Tarif schläft nach 15 min ein)
   SPIELE.forEach((s) => {
-    if (!s.url || !s.server) return;
+    const ping = s.wecken || (s.server && s.url ? s.url.replace(/\/+$/, '') + '/healthz' : '');
+    if (!ping) return;
     status[s.name] = 'wake';
-    const base = s.url.replace(/\/+$/, '');
     const ctl = new AbortController();
     setTimeout(() => ctl.abort(), 90000);
-    fetch(base + '/healthz', { mode: 'no-cors', cache: 'no-store', signal: ctl.signal })
+    fetch(ping, { mode: 'no-cors', cache: 'no-store', signal: ctl.signal })
       .then(() => { status[s.name] = 'ok'; render(); })
       .catch(() => { status[s.name] = 'err'; render(); });
   });
@@ -397,7 +398,7 @@ const SPIELE = [
     const list = SPIELE.filter(fits);
     $('games').innerHTML = list.map((s, i) => {
       const st = !s.url ? '<span class="st">noch nicht online</span>'
-        : !s.server ? '<span class="st ok">bereit</span>'
+        : !status[s.name] ? '<span class="st ok">bereit</span>'
         : status[s.name] === 'ok' ? '<span class="st ok">● wach</span>'
         : status[s.name] === 'err' ? '<span class="st">nicht erreichbar</span>'
         : '<span class="st wake">wird geweckt …</span>';
