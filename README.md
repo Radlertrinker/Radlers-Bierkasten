@@ -19,11 +19,11 @@ Oben in `index.html` steht die Liste `SPIELE`:
 
 ## Zurück zum Hub
 
-Spion & Imposter und Werwolf zeigen oben einen 🏠-Knopf, wenn auf Render die Umgebungsvariable `HUB_URL` gesetzt ist (z. B. `https://radlertrinker.github.io/radlers-bierkasten/`). Dito, Boggle und Galgenmännchen können den Knopf später genauso bekommen.
+Alle Spiele haben oben einen 🏠-Knopf, der fest auf `https://radlertrinker.github.io/Radlers-Bierkasten/` zeigt. Groß- und Kleinschreibung zählt.
 
 ## Veröffentlichen (kostenlos, ohne Server)
 
-**GitHub Pages:** Repo → Settings → Pages → Branch `main`, Ordner `/ (root)` → Save. Die Adresse ist dann `https://radlertrinker.github.io/radlers-bierkasten/`.
+**GitHub Pages:** Repo → Settings → Pages → Branch `main`, Ordner `/ (root)` → Save. Die Adresse ist dann `https://radlertrinker.github.io/Radlers-Bierkasten/`.
 
 Alternativ als **Render Static Site**: Publish Directory `.`, kein Build-Befehl. Eine Static Site schläft nicht ein.
 
