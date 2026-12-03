@@ -30,3 +30,8 @@ Alternativ als **Render Static Site**: Publish Directory `.`, kein Build-Befehl.
 ## Später möglich
 
 Alle Spiele auf einem Server zusammenlegen (`/dito`, `/spion`, `/werwolf`). Dann gibt es nur einen Kaltstart und ein gemeinsames Login per Spielleiter-PIN. Dafür müssen die bestehenden Spiele umgebaut werden, deshalb ist das ein eigener Schritt.
+
+## Weitere Dateien
+
+- [DESIGN.md](DESIGN.md): einheitlicher Design- und Technik-Leitfaden für alle Radler-Spiele
+- [SPIELIDEEN.md](SPIELIDEEN.md): Ideenliste. Mit `✅ bauen` markierte Spiele baut die tägliche Aufgabe in der Spielehalle.
